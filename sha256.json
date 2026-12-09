@@ -1,5 +1,5 @@
 {
-  "version": "v4.787",
+  "version": "v4.788",
   "files": {
     "DmReg.dll": {
       "sha256": "2a37ce301490bd4b7c5d02b768b054705fe4620db6ef81061718c1fe89c9f27e",
@@ -22,16 +22,16 @@
       "size": 4218380
     },
     "win11/dot-beta.exe": {
-      "sha256": "d7d44eb4ac2ffc939e24ef080d9075b228153927fbb1b81f9e2848044d65e813",
-      "size": 27164761
+      "sha256": "0b8e9e72ebd4d5a6e5bc56a472356fadcb2a194f93a78fca2dff36f8f708d366",
+      "size": 27169881
     },
     "win11/dot.exe": {
-      "sha256": "d7d44eb4ac2ffc939e24ef080d9075b228153927fbb1b81f9e2848044d65e813",
-      "size": 27164761
+      "sha256": "0b8e9e72ebd4d5a6e5bc56a472356fadcb2a194f93a78fca2dff36f8f708d366",
+      "size": 27169881
     },
     "win7/dot.exe": {
-      "sha256": "d7d44eb4ac2ffc939e24ef080d9075b228153927fbb1b81f9e2848044d65e813",
-      "size": 27164761
+      "sha256": "0b8e9e72ebd4d5a6e5bc56a472356fadcb2a194f93a78fca2dff36f8f708d366",
+      "size": 27169881
     }
   }
 }
